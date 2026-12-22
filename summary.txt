@@ -1,0 +1,5 @@
+Cybersecurity Login Events Summary
+Number of records: 6
+Total response time: 2825.5 ms
+Smallest response time: 95.5 ms
+Largest response time: 1300.0 ms

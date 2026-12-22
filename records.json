@@ -1,0 +1,51 @@
+[
+    {
+        "name": "alice",
+        "category": "web",
+        "status": "success",
+        "value": 120.0,
+        "code": "WEB-101"
+    },
+    {
+        "name": "bob",
+        "category": "mobile",
+        "status": "failed",
+        "value": 850.0,
+        "code": "MOB-102"
+    },
+    {
+        "name": "charlie",
+        "category": "web",
+        "status": "success",
+        "value": 95.5,
+        "code": "WEB-103"
+    },
+    {
+        "name": "alice",
+        "category": "mobile",
+        "status": "failed",
+        "value": 1300.0,
+        "code": "MOB-104"
+    },
+    {
+        "name": "diana",
+        "category": "web",
+        "status": "success",
+        "value": 240.0,
+        "code": "WEB-105alice"
+    },
+    {
+        "name": "alice",
+        "category": "ss",
+        "status": "w",
+        "value": 220.0,
+        "code": "w"
+    },
+    {
+        "name": "manu",
+        "category": "web",
+        "status": "failed",
+        "value": 220.0,
+        "code": "WEB-156"
+    }
+]

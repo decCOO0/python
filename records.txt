@@ -1,0 +1,7 @@
+alice; web; success; 120; WEB-101
+bob; mobile; failed; 850; MOB-102
+charlie; web; success; 95.5; WEB-103
+alice; mobile; failed; 1300; MOB-104
+diana; web; success; 240; WEB-105alice; web; succes; 22; WEB-101
+alice; ss; w; 220.0; w
+; ; ; ; 
